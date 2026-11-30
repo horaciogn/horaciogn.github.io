@@ -167,14 +167,14 @@ footer .in{padding-block:22px 34px;color:var(--muted);font-size:.9rem;display:fl
       <h1>Mantengo en marcha un pequeño <em>centro de datos</em>. En casa, cada día.</h1>
       <p class="lead">Soy <b>Horacio</b>, estudiante de 2.º de SMR (Sistemas Microinformáticos y Redes). Desde noviembre de 2026 monto y cuido mis propios servidores: <b>copias de seguridad, protección frente a ataques, avisos automáticos y resolución de averías</b>. Es el trabajo diario del departamento de informática de una empresa, a escala pequeña, y aquí está documentado.</p>
       <div class="who">
-        <span class="pill" id="actualizado">Actualizado el 25/11/2026</span>
+        <span class="pill" id="actualizado">Actualizado el 30/11/2026</span>
       </div>
       <div class="cta">
         <a class="btn main" href="#aporto">Qué puedo aportar</a>
         <a class="btn alt" href="#casos">Problemas que he resuelto</a>
       </div>
     </div>
-    <div class="rack" role="img" aria-label="Esquema del armario de servidores: copias, seguridad, vigilancia, aplicaciones, inteligencia artificial y laboratorio, todos en marcha">
+    <div class="rack" role="img" aria-label="Esquema del armario de servidores: copias, seguridad, vigilancia, aplicaciones e inteligencia artificial, en marcha; y laboratorio, que se enciende solo para practicar">
       <div class="rack-top"><span>Home Lab</span><span>en marcha</span></div>
       <div class="u"><span class="led"></span><span>Copias de seguridad</span><i></i></div>
       <div class="u"><span class="led"></span><span>Seguridad 24 h</span><i></i></div>
@@ -189,8 +189,8 @@ footer .in{padding-block:22px 34px;color:var(--muted);font-size:.9rem;display:fl
 <div class="in">
   <div class="facts" aria-label="El laboratorio en cifras">
     <div class="fact"><b>2</b><span>servidores físicos que trabajan juntos</span></div>
-    <div class="fact"><b>40+</b><span>servicios en marcha, 46 vigilados día y noche</span></div>
-    <div class="fact"><b>3</b><span>copias de seguridad independientes de los datos</span></div>
+    <div class="fact"><b>40</b><span>servicios y equipos vigilados día y noche</span></div>
+    <div class="fact"><b>3</b><span>sitios con los datos importantes: el original, el otro servidor y la nube</span></div>
     <div class="fact"><b>4</b><span>equipos de prácticas de ciberseguridad, aislados</span></div>
   </div>
 </div>
@@ -215,12 +215,12 @@ footer .in{padding-block:22px 34px;color:var(--muted);font-size:.9rem;display:fl
     <p>Lo que hago a diario en mi laboratorio, explicado sin tecnicismos. Debajo de cada punto, las herramientas que uso.</p>
   </div>
   <div class="offer">
-    <article class="card"><span class="n">Datos</span><h3>Que no se pierda nada</h3><p>Copias de seguridad automáticas en tres sitios distintos, y cada mes compruebo que de verdad se pueden recuperar.</p><span class="tools">Proxmox Backup Server · restic · ZFS</span></article>
-    <article class="card"><span class="n">Avisos</span><h3>Ver los problemas antes que los usuarios</h3><p>Vigilo 46 servicios y el estado de los discos. Si algo falla o un disco empieza a estropearse, me llega un aviso al móvil.</p><span class="tools">Prometheus · Grafana · Uptime Kuma · SMART</span></article>
-    <article class="card"><span class="n">Seguridad</span><h3>Proteger los equipos</h3><p>Detección de intrusiones, bloqueo automático de ataques, contraseñas en un gestor propio y acceso desde fuera solo por VPN.</p><span class="tools">Wazuh · CrowdSec · Fail2ban · VPN</span></article>
-    <article class="card"><span class="n">Servidores</span><h3>Montar y mantener servidores</h3><p>Muchos sistemas en dos máquinas físicas, cada servicio separado para que un fallo no arrastre a los demás.</p><span class="tools">Proxmox VE · contenedores LXC · máquinas virtuales · Docker</span></article>
-    <article class="card"><span class="n">Redes</span><h3>Redes ordenadas y cifradas</h3><p>DNS propio, conexiones cifradas en todos los servicios y una red de pruebas separada con su propio cortafuegos.</p><span class="tools">DNS · HTTPS · OPNsense · Samba y NFS · Windows Server y Active Directory</span></article>
-    <article class="card"><span class="n">Tiempo</span><h3>Automatizar lo repetitivo</h3><p>Actualizaciones que se deshacen solas si algo falla, informes mensuales y un asistente de IA (Claude) con permisos limitados que arregla fallos sencillos.</p><span class="tools">Bash · Python · systemd · agentes de IA</span></article>
+    <article class="card"><span class="n">Datos</span><h3>Que no se pierda nada</h3><p>Copias de seguridad automáticas de los dos servidores: las del principal se guardan en el otro y lo importante, además, cifrado en la nube. Una prueba mensual comprueba que de verdad se pueden recuperar.</p><span class="tools">Proxmox Backup Server · restic · ZFS</span></article>
+    <article class="card"><span class="n">Avisos</span><h3>Ver los problemas antes que los usuarios</h3><p>Vigilo 40 servicios y equipos, además del estado de los discos. Si algo falla o un disco empieza a estropearse, el sistema está preparado para avisarme.</p><span class="tools">Prometheus · Uptime Kuma · SMART</span></article>
+    <article class="card"><span class="n">Seguridad</span><h3>Proteger los equipos</h3><p>Cortafuegos en los dos servidores, detección de intrusiones, bloqueo automático de ataques, contraseñas en un gestor propio y gestión desde fuera solo por una conexión privada cifrada (VPN).</p><span class="tools">Wazuh · CrowdSec · Fail2ban · cortafuegos de Proxmox · VPN</span></article>
+    <article class="card"><span class="n">Servidores</span><h3>Montar y mantener servidores</h3><p>Muchos sistemas en dos máquinas físicas, con los servicios separados por grupos para limitar el alcance de un fallo.</p><span class="tools">Proxmox VE · contenedores LXC · máquinas virtuales · Docker</span></article>
+    <article class="card"><span class="n">Redes</span><h3>Redes ordenadas y cifradas</h3><p>Reparto de direcciones y traducción de los nombres de las webs (DNS) propios para toda la casa, con un DNS de reserva; acceso cifrado (HTTPS) a las aplicaciones web principales y una red de pruebas separada con su propio cortafuegos.</p><span class="tools">DNS y DHCP · HTTPS · OPNsense · Samba y NFS · Windows Server y Active Directory</span></article>
+    <article class="card"><span class="n">Tiempo</span><h3>Automatizar lo repetitivo</h3><p>Actualizaciones con copia previa e intento automático de volver atrás, informes mensuales y un asistente de IA (Claude) que arregla fallos sencillos siguiendo reglas fijas.</p><span class="tools">Bash · Python · systemd · agentes de IA</span></article>
   </div>
 </section>
 
@@ -232,46 +232,52 @@ footer .in{padding-block:22px 34px;color:var(--muted);font-size:.9rem;display:fl
   </div>
   <div class="cases">
     <article class="case">
+      <h3>Tras un corte de luz, la seguridad parecía encendida pero no analizaba nada</h3>
+      <div><span class="k">Qué pasaba</span><p>El sistema que detecta intrusiones (Wazuh) arrancó, pero no analizaba nada y los dos servidores salían como desconectados.</p></div>
+      <div><span class="k">Por qué</span><p>El apagón dejó un archivo con el número de identificación antiguo de la parte de análisis (PID). Otro programa había recibido ese mismo número, así que el sistema creía que ya estaba en marcha y no la arrancaba.</p></div>
+      <div><span class="k fix">Cómo lo arreglé</span><p>Borré los restos y lo reinicié. Después creé un vigilante que lo revisa cada pocos minutos; si está parado, limpia los restos, lo reinicia y lo deja registrado.</p></div>
+    </article>
+    <article class="case">
+      <h3>Los discos se desconectaban al ampliar el almacenamiento</h3>
+      <div><span class="k">Qué pasaba</span><p>Al pasar de 3 a 4 discos, dos se desconectaron a mitad del proceso y el almacenamiento llegó a pararse.</p></div>
+      <div><span class="k">Por qué</span><p>Uno de los discos recién puestos estaba averiado y no conseguía arrancar. Lo más probable es que dejara sin corriente a los demás, aunque no pude demostrarlo.</p></div>
+      <div><span class="k fix">Cómo lo arreglé</span><p>Retiré el disco averiado y cambié los cables. La ampliación terminó y la revisión completa (scrub) acabó con 0 errores; los dos archivos dañados se recuperaron.</p></div>
+    </article>
+    <article class="case">
       <h3>Un disco de 2 TB se estropea con datos dentro</h3>
-      <div><span class="k">Qué pasaba</span><p>El disco dejó de responder y su copia semanal empezó a fallar.</p></div>
+      <div><span class="k">Qué pasaba</span><p>El disco dejó de responder y la copia semanal que se guardaba en él empezó a fallar.</p></div>
       <div><span class="k">Por qué</span><p>Los datos de salud del disco (SMART) mostraban errores en aumento. Era la única copia de parte de los datos.</p></div>
-      <div><span class="k fix">Cómo lo arreglé</span><p>Rescaté lo que se podía leer, pasé los datos a un conjunto de discos que aguanta la rotura de uno y rehíce las copias en tres sitios.</p></div>
+      <div><span class="k fix">Cómo lo arreglé</span><p>Rescaté lo que se podía leer, pasé los datos a un conjunto de discos que aguanta la rotura de uno y rehíce las copias: en el otro servidor y, solo lo importante, también en la nube.</p></div>
     </article>
     <article class="case">
       <h3>Toda la red de casa iba lenta</h3>
-      <div><span class="k">Qué pasaba</span><p>Cada conexión al router tardaba 70-80 ms, desde los dos servidores.</p></div>
-      <div><span class="k">Por qué</span><p>Medí con las descargas en pausa y no era el servidor: el router se saturaba con miles de conexiones abiertas a la vez.</p></div>
-      <div><span class="k fix">Cómo lo arreglé</span><p>Limité las conexiones del programa de descargas de 1.000 a 400. La red volvió a ir bien.</p></div>
+      <div><span class="k">Qué pasaba</span><p>Los vídeos se cortaban y el router tardaba unos 100 ms en responder; lo normal son menos de 10.</p></div>
+      <div><span class="k">Por qué</span><p>Mi primera sospecha, el router, no era: lo reinicié y no mejoró, y con las descargas en pausa la velocidad seguía siendo muy baja. El cuello de botella eran los adaptadores que llevan la red por los cables de la luz (PLC), enchufados en regletas.</p></div>
+      <div><span class="k fix">Cómo lo arreglé</span><p>Los conecté directos a la pared: la respuesta bajó de unos 100 a unos 10 ms y la velocidad máxima de bajada subió de unos 2 a unos 7 MB/s.</p></div>
     </article>
     <article class="case">
       <h3>Un servidor gastaba su disco escribiendo sin parar</h3>
-      <div><span class="k">Qué pasaba</span><p>El disco escribía 53 MB/s sin descanso y la IA local no respondía.</p></div>
+      <div><span class="k">Qué pasaba</span><p>El disco escribía 53 MB/s de media, sin descanso.</p></div>
       <div><span class="k">Por qué</span><p>El modelo de IA llenaba casi toda la memoria asignada y el sistema usaba el disco como memoria de reserva (swap).</p></div>
       <div><span class="k fix">Cómo lo arreglé</span><p>Le di más memoria (de 6 a 9 GB). Las escrituras bajaron a 0,8 MB/s, 66 veces menos, y el disco dura más.</p></div>
     </article>
     <article class="case">
       <h3>Un servicio se caía por falta de memoria</h3>
       <div><span class="k">Qué pasaba</span><p>El sistema cerraba a la fuerza la aplicación web de IA.</p></div>
-      <div><span class="k">Por qué</span><p>Al cargar datos, la aplicación pasaba de su límite de 4 GB.</p></div>
-      <div><span class="k fix">Cómo lo arreglé</span><p>Subí el límite a 6 GB y creé una revisión mensual automática que compara lo que usa cada servicio con lo que tiene.</p></div>
+      <div><span class="k">Por qué</span><p>La aplicación llegó a usar 3,6 GB y, sumada a los demás programas de su grupo, pasaba del límite de 4 GB.</p></div>
+      <div><span class="k fix">Cómo lo arreglé</span><p>Subí el límite del grupo a 6 GB y creé una revisión mensual automática que compara lo que usa cada servicio con lo que tiene. Cuando el consumo bajó a unos 1,5 GB, lo dejé de nuevo en 4 GB.</p></div>
     </article>
     <article class="case">
       <h3>El procesador iba a menos de la mitad de su velocidad</h3>
       <div><span class="k">Qué pasaba</span><p>Las tareas pesadas iban lentas: la CPU no pasaba de 1,6 GHz aunque llega a 3,9 GHz.</p></div>
       <div><span class="k">Por qué</span><p>El modo de ahorro (<span class="mono">powersave</span>) la dejaba fija en la velocidad mínima.</p></div>
-      <div><span class="k fix">Cómo lo arreglé</span><p>Cambié a un modo que baja en reposo y sube cuando hay trabajo (<span class="mono">schedutil</span>; en el servidor AMD, <span class="mono">amd-pstate-epp</span>).</p></div>
-    </article>
-    <article class="case">
-      <h3>No se podía guardar una «foto» de algunos servicios</h3>
-      <div><span class="k">Qué pasaba</span><p>El sistema no dejaba hacer instantáneas de los servicios que usan carpetas compartidas.</p></div>
-      <div><span class="k">Por qué</span><p>Ese tipo de carpeta compartida no admite instantáneas, y bloqueaba la función para todo el servicio.</p></div>
-      <div><span class="k fix">Cómo lo arreglé</span><p>Hago la instantánea directamente sobre el disco del servicio. Puedo volver atrás en segundos sin tocar los datos compartidos.</p></div>
+      <div><span class="k fix">Cómo lo arreglé</span><p>Cambié a un modo que baja en reposo y sube cuando hay trabajo (<span class="mono">schedutil</span>).</p></div>
     </article>
     <article class="case">
       <h3>Dos programas que no se entendían</h3>
       <div><span class="k">Qué pasaba</span><p>El programa de subtítulos no podía usar el reconocimiento de voz instalado en la tarjeta gráfica.</p></div>
       <div><span class="k">Por qué</span><p>Cada uno esperaba el audio en un formato y una dirección distintos.</p></div>
-      <div><span class="k fix">Cómo lo arreglé</span><p>Escribí un pequeño traductor en Python que conecta los dos. Ahora se crean subtítulos sin instalar nada más.</p></div>
+      <div><span class="k fix">Cómo lo arreglé</span><p>Escribí un pequeño traductor en Python que conecta los dos. Ahora se pueden crear subtítulos en el idioma del audio o en inglés sin instalar nada más.</p></div>
     </article>
   </div>
 </section>
@@ -280,7 +286,7 @@ footer .in{padding-block:22px 34px;color:var(--muted);font-size:.9rem;display:fl
   <div class="sec-head">
     <span class="eyebrow">Para el equipo técnico</span>
     <h2 id="h-arq">Cómo está montado</h2>
-    <p>Dos servidores en clúster. Cada servicio vive en su propio contenedor, con su memoria y su disco, y se copia y se restaura por separado.</p>
+    <p>Dos servidores en clúster. Los servicios se reparten por grupos en contenedores, cada uno con su memoria y su disco, que se copian y se restauran por separado.</p>
   </div>
   <div class="nodes">
     <article class="node">
@@ -289,15 +295,16 @@ footer .in{padding-block:22px 34px;color:var(--muted);font-size:.9rem;display:fl
         <dt>CPU</dt><dd>Intel Core i7-3770 (4 núcleos / 8 hilos)</dd>
         <dt>RAM</dt><dd>32 GB</dd>
         <dt>Sistema</dt><dd>ZFS en espejo, 2 × SSD 240 GB</dd>
-        <dt>Datos</dt><dd>ZFS raidz1, 3 × HDD 500 GB</dd>
+        <dt>Datos</dt><dd>ZFS raidz1, 4 × HDD 500 GB</dd>
+        <dt>Temporal</dt><dd>SSD 240 GB para archivos temporales</dd>
       </dl>
       <ul class="cts">
-        <li><b>DNS propio</b> con bloqueo de anuncios</li>
+        <li><b>DNS y DHCP propios</b> para toda la casa, con bloqueo de anuncios</li>
         <li><b>NAS</b>: carpetas compartidas por Samba</li>
         <li><b>Biblioteca multimedia</b> automatizada</li>
         <li><b>Proxy HTTPS</b>, monitorización, gestor de contraseñas y Git</li>
         <li><b>Wazuh</b>: detección de intrusiones (SIEM)</li>
-        <li><b>Aplicaciones</b>: fotos, documentos con OCR, métricas y domótica</li>
+        <li><b>Aplicaciones</b>: fotos, documentos con OCR y métricas</li>
         <li><b>Agente de automatización</b> con IA</li>
         <li><b>Laboratorio de ciberseguridad</b>: OPNsense, Kali, Metasploitable y Windows Server con Active Directory</li>
       </ul>
@@ -314,12 +321,13 @@ footer .in{padding-block:22px 34px;color:var(--muted);font-size:.9rem;display:fl
         <li><b>Jellyfin</b> con conversión de vídeo por GPU</li>
         <li><b>IA local</b>: modelos de lenguaje, voz a texto y generación de imágenes</li>
         <li><b>Proxmox Backup Server</b>: copias diarias sin duplicados</li>
+        <li><b>DNS de reserva</b>, sincronizado con el principal</li>
       </ul>
-      <p class="net">Red: acceso desde fuera solo por VPN, sin puertos abiertos en el router. El laboratorio va en una red aislada detrás de su propio cortafuegos.</p>
+      <p class="net">Red: gestión desde fuera solo por VPN; cortafuegos en los dos servidores, que solo deja pasar lo permitido. El laboratorio va en una red aislada detrás de su propio cortafuegos.</p>
     </article>
   </div>
   <div class="tags" aria-label="Herramientas">
-    <span class="tag">Proxmox VE</span><span class="tag">ZFS</span><span class="tag">Debian</span><span class="tag">Docker Compose</span><span class="tag">Caddy</span><span class="tag">AdGuard Home</span><span class="tag">Wazuh</span><span class="tag">CrowdSec</span><span class="tag">Fail2ban</span><span class="tag">Prometheus</span><span class="tag">Grafana</span><span class="tag">Uptime Kuma</span><span class="tag">ntfy</span><span class="tag">restic</span><span class="tag">Immich</span><span class="tag">Paperless-ngx</span><span class="tag">Forgejo</span><span class="tag">n8n</span><span class="tag">Home Assistant</span><span class="tag">Jellyfin</span><span class="tag">Ollama</span><span class="tag">whisper.cpp</span><span class="tag">OPNsense</span><span class="tag">Active Directory</span>
+    <span class="tag">Proxmox VE</span><span class="tag">ZFS</span><span class="tag">Debian</span><span class="tag">Docker Compose</span><span class="tag">Caddy</span><span class="tag">AdGuard Home</span><span class="tag">Wazuh</span><span class="tag">CrowdSec</span><span class="tag">Fail2ban</span><span class="tag">Prometheus</span><span class="tag">Uptime Kuma</span><span class="tag">ntfy</span><span class="tag">restic</span><span class="tag">Immich</span><span class="tag">Paperless-ngx</span><span class="tag">Forgejo</span><span class="tag">n8n</span><span class="tag">Jellyfin</span><span class="tag">Ollama</span><span class="tag">whisper.cpp</span><span class="tag">OPNsense</span><span class="tag">Active Directory</span>
   </div>
 </section>
 
@@ -327,17 +335,20 @@ footer .in{padding-block:22px 34px;color:var(--muted);font-size:.9rem;display:fl
   <div class="sec-head">
     <span class="eyebrow">Automatización</span>
     <h2 id="h-auto">Lo que funciona solo</h2>
-    <p>Cada tarea avisa al móvil y deja registro. Las que cambian algo se pueden deshacer.</p>
+    <p>Las tareas dejan registro y las más importantes tienen avisos configurados. Antes de actualizar las aplicaciones se guarda una copia para poder volver atrás.</p>
   </div>
   <div class="autos">
-    <div class="auto"><span class="when">Cada pocos minutos</span><h3>Autorreparación</h3><p>Si un servicio lleva un rato caído, un asistente busca la causa, aplica solo arreglos seguros, lo comprueba y avisa.</p></div>
+    <div class="auto"><span class="when">Cada pocos minutos</span><h3>Autorreparación</h3><p>Si un servicio lleva un rato caído, un asistente busca la causa, aplica solo arreglos seguros, lo comprueba y lo deja apuntado.</p></div>
     <div class="auto"><span class="when">Cada pocos minutos</span><h3>Salud del hardware</h3><p>Estado de discos y servicios, con aviso en cuanto algo empeora.</p></div>
-    <div class="auto"><span class="when">Cada noche</span><h3>Copias de seguridad</h3><p>Todos los servicios se copian al otro servidor y se guardan copias diarias, semanales y mensuales.</p></div>
+    <div class="auto"><span class="when">Cada pocos minutos</span><h3>Seguridad que se repara</h3><p>Comprueba que la detección de intrusiones analiza de verdad. Si se para, la limpia y la reinicia.</p></div>
+    <div class="auto"><span class="when">Cada hora</span><h3>Red con reserva</h3><p>El DNS de reserva se pone igual que el principal. Otro vigilante, más frecuente, comprueba que la casa recibe direcciones y, si falla el aviso normal, usa un segundo canal.</p></div>
+    <div class="auto"><span class="when">Tras un corte de luz</span><h3>Encendido automático</h3><p>Los dos servidores están configurados para encenderse solos, arrancar sus servicios y avisar.</p></div>
+    <div class="auto"><span class="when">Cada noche</span><h3>Copias de seguridad</h3><p>Los servicios se copian al servidor de copias y se guardan versiones diarias, semanales y mensuales.</p></div>
     <div class="auto"><span class="when">Cada noche</span><h3>Copia fuera de casa</h3><p>Lo importante, cifrado y guardado en la nube.</p></div>
-    <div class="auto"><span class="when">Cada semana</span><h3>Actualizaciones seguras</h3><p>Antes de actualizar se guarda una instantánea. Si algo deja de funcionar, se vuelve atrás solo.</p></div>
+    <div class="auto"><span class="when">Cada semana</span><h3>Actualizaciones con vuelta atrás</h3><p>Antes de actualizar se guarda una instantánea. Si algo deja de funcionar, el sistema intenta volver atrás solo y queda registrado para revisarlo.</p></div>
     <div class="auto"><span class="when">Cada mes</span><h3>Prueba de recuperación</h3><p>Recupera una copia real en un equipo de pruebas, comprueba que arranca y lo borra.</p></div>
     <div class="auto"><span class="when">Cada mes</span><h3>Informe de capacidad</h3><p>Espacio libre, ritmo de crecimiento, fecha estimada de llenado y estado de los discos.</p></div>
-    <div class="auto"><span class="when">Al momento</span><h3>Audio a texto</h3><p>Los audios que se dejan en una carpeta se pasan a texto con IA en la tarjeta gráfica.</p></div>
+    <div class="auto"><span class="when">Cuando hace falta</span><h3>Voz a texto</h3><p>Un servicio propio, en la tarjeta gráfica, transcribe el audio de los vídeos para crear subtítulos.</p></div>
   </div>
 </section>
 
@@ -347,13 +358,18 @@ footer .in{padding-block:22px 34px;color:var(--muted);font-size:.9rem;display:fl
     <h2 id="h-bit">Cómo ha ido creciendo</h2>
   </div>
   <ol id="bitacora" reversed>
+    <li><time datetime="2026-11-27">27 nov 2026</time><p>Revisión a fondo de todo el laboratorio: programas al día, sistema renovado en dos servicios, aplicaciones sin uso retiradas y cortafuegos activo en los dos servidores, que solo deja pasar lo permitido.</p></li>
+    <li><time datetime="2026-11-26">26 nov 2026</time><p>Un corte de luz apagó los dos servidores y no volvieron solos: los configuré para encenderse al volver la corriente y creé un vigilante que repara la detección de intrusiones si arranca a medias. Ese mismo día, toda la casa pasó a usar mi propio servidor de direcciones y DNS, con bloqueo de anuncios y un DNS de reserva.</p></li>
+    <li><time datetime="2026-11-25">25 nov 2026</time><p>Puse un límite de memoria al programa que organiza la biblioteca multimedia, que se quedaba sin ella, para que se reinicie él solo sin afectar a los demás, y retiré seis aplicaciones sin uso. Al preparar el reparto de direcciones de la casa no llegaban las peticiones: las cortaba el cortafuegos interno del propio servicio.</p></li>
+    <li><time datetime="2026-11-24">24 nov 2026</time><p>Amplié el almacenamiento de 3 a 4 discos conservando los datos y reutilicé un disco SSD para los archivos temporales. Por el camino localicé y retiré un disco averiado.</p></li>
+    <li><time datetime="2026-11-23">23 nov 2026</time><p>Resuelta la lentitud de la red de casa: el cuello de botella eran los adaptadores que llevan la red por los cables de la luz (PLC), enchufados en regletas.</p></li>
     <li><time datetime="2026-11-22">22 nov 2026</time><p>Generador de imágenes con IA en mi propia tarjeta gráfica, sin servicios de pago: una imagen en 10-17 segundos, compartiendo la tarjeta con el modelo de lenguaje.</p></li>
     <li><time datetime="2026-11-21">21 nov 2026</time><p>Encontré un servicio de IA que desgastaba el disco por falta de memoria y ajusté la memoria de dos servicios. Actualicé los dos servidores con una conexión muy lenta descargando cada paquete una sola vez.</p></li>
-    <li><time datetime="2026-11-20">20 nov 2026</time><p>Autorreparación de servicios, actualizaciones que se deshacen si fallan, informe mensual de capacidad y subtítulos automáticos con IA. Quité paneles que no se usaban y añadí avisos al móvil cuando cambia una web vigilada.</p></li>
+    <li><time datetime="2026-11-20">20 nov 2026</time><p>Autorreparación de servicios, actualizaciones con vuelta atrás automática, informe mensual de capacidad y subtítulos automáticos con IA. Quité paneles que no se usaban y añadí avisos al móvil cuando cambia una web vigilada.</p></li>
     <li><time datetime="2026-11-19">19 nov 2026</time><p>Las tareas programadas pasan al propio servidor, sin depender del ordenador. Copia cifrada fuera de casa.</p></li>
-    <li><time datetime="2026-11-18">18 nov 2026</time><p>Servidor multimedia movido al segundo servidor, con la tarjeta gráfica. Bloqueo automático de ataques. Laboratorio de ciberseguridad con cortafuegos, equipo atacante, equipo vulnerable y un dominio de Windows.</p></li>
-    <li><time datetime="2026-11-17">17 nov 2026</time><p>Conexiones cifradas (HTTPS) para todos los servicios, servidor de copias de seguridad y una veintena de aplicaciones nuevas.</p></li>
-    <li><time datetime="2026-11-15">15 nov 2026</time><p>Segundo servidor con tarjeta gráfica y los dos unidos en clúster. Primera IA en local.</p></li>
+    <li><time datetime="2026-11-18">18 nov 2026</time><p>Servidor multimedia movido al segundo servidor, con la tarjeta gráfica, y bloqueo automático de ataques. Laboratorio de ciberseguridad con cortafuegos, equipo atacante, equipo vulnerable y un dominio de Windows.</p></li>
+    <li><time datetime="2026-11-17">17 nov 2026</time><p>Conexiones cifradas (HTTPS) para las aplicaciones web, servidor de copias de seguridad y una veintena de aplicaciones nuevas.</p></li>
+    <li><time datetime="2026-11-15">15 nov 2026</time><p>Segundo servidor con tarjeta gráfica y los dos unidos en clúster. La IA en local pasa a usar la tarjeta gráfica y responde unas cinco veces más rápido.</p></li>
     <li><time datetime="2026-11-06">6 nov 2026</time><p>Se estropea el disco externo de 2 TB: rescate de datos y nuevo diseño de las copias.</p></li>
     <li><time datetime="2026-11-05">5 nov 2026</time><p>Vigilancia de servicios con avisos al móvil y un control automático de la salud de los discos.</p></li>
     <li><time datetime="2026-11-03">3 nov 2026</time><p>Primer servidor en marcha: Proxmox con discos en espejo, carpetas compartidas y los primeros servicios.</p></li>
