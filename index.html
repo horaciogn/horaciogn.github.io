@@ -167,7 +167,7 @@ footer .in{padding-block:22px 34px;color:var(--muted);font-size:.9rem;display:fl
       <h1>Mantengo en marcha un pequeño <em>centro de datos</em>. En casa, cada día.</h1>
       <p class="lead">Soy <b>Horacio</b>, estudiante de 2.º de SMR (Sistemas Microinformáticos y Redes). Desde noviembre de 2026 monto y cuido mis propios servidores: <b>copias de seguridad, protección frente a ataques, avisos automáticos y resolución de averías</b>. Es el trabajo diario del departamento de informática de una empresa, a escala pequeña, y aquí está documentado.</p>
       <div class="who">
-        <span class="pill" id="actualizado">Actualizado el 30/11/2026</span>
+        <span class="pill" id="actualizado">Actualizado el 06/12/2026</span>
       </div>
       <div class="cta">
         <a class="btn main" href="#aporto">Qué puedo aportar</a>
@@ -345,7 +345,7 @@ footer .in{padding-block:22px 34px;color:var(--muted);font-size:.9rem;display:fl
     <div class="auto"><span class="when">Tras un corte de luz</span><h3>Encendido automático</h3><p>Los dos servidores están configurados para encenderse solos, arrancar sus servicios y avisar.</p></div>
     <div class="auto"><span class="when">Cada noche</span><h3>Copias de seguridad</h3><p>Los servicios se copian al servidor de copias y se guardan versiones diarias, semanales y mensuales.</p></div>
     <div class="auto"><span class="when">Cada noche</span><h3>Copia fuera de casa</h3><p>Lo importante, cifrado y guardado en la nube.</p></div>
-    <div class="auto"><span class="when">Cada semana</span><h3>Actualizaciones con vuelta atrás</h3><p>Antes de actualizar se guarda una instantánea. Si algo deja de funcionar, el sistema intenta volver atrás solo y queda registrado para revisarlo.</p></div>
+    <div class="auto"><span class="when">Cada semana</span><h3>Actualizaciones con vuelta atrás</h3><p>Antes de actualizar se guarda una instantánea, con el motor de contenedores parado para que quede limpia; si un equipo ya va mal, se lo salta. Si algo deja de funcionar, el sistema intenta volver atrás solo y queda registrado para revisarlo.</p></div>
     <div class="auto"><span class="when">Cada mes</span><h3>Prueba de recuperación</h3><p>Recupera una copia real en un equipo de pruebas, comprueba que arranca y lo borra.</p></div>
     <div class="auto"><span class="when">Cada mes</span><h3>Informe de capacidad</h3><p>Espacio libre, ritmo de crecimiento, fecha estimada de llenado y estado de los discos.</p></div>
     <div class="auto"><span class="when">Cuando hace falta</span><h3>Voz a texto</h3><p>Un servicio propio, en la tarjeta gráfica, transcribe el audio de los vídeos para crear subtítulos.</p></div>
@@ -358,6 +358,8 @@ footer .in{padding-block:22px 34px;color:var(--muted);font-size:.9rem;display:fl
     <h2 id="h-bit">Cómo ha ido creciendo</h2>
   </div>
   <ol id="bitacora" reversed>
+    <li><time datetime="2026-12-06">6 dic 2026</time><p>Un corte de luz sirvió de prueba real: los dos servidores se encendieron solos al volver la corriente. Además, las tareas automáticas que chocaban con el límite semanal de uso del asistente de IA ya no se reintentan en vano: leen cuándo se renueva y se reprograman para ese momento.</p></li>
+    <li><time datetime="2026-11-28">28 nov 2026</time><p>Reforcé las actualizaciones automáticas tras una avería en el servidor de aplicaciones: ahora paran el motor de contenedores antes de guardar la copia previa y, si ese motor no responde, se saltan ese equipo para no empeorar el fallo.</p></li>
     <li><time datetime="2026-11-27">27 nov 2026</time><p>Revisión a fondo de todo el laboratorio: programas al día, sistema renovado en dos servicios, aplicaciones sin uso retiradas y cortafuegos activo en los dos servidores, que solo deja pasar lo permitido.</p></li>
     <li><time datetime="2026-11-26">26 nov 2026</time><p>Un corte de luz apagó los dos servidores y no volvieron solos: los configuré para encenderse al volver la corriente y creé un vigilante que repara la detección de intrusiones si arranca a medias. Ese mismo día, toda la casa pasó a usar mi propio servidor de direcciones y DNS, con bloqueo de anuncios y un DNS de reserva.</p></li>
     <li><time datetime="2026-11-25">25 nov 2026</time><p>Puse un límite de memoria al programa que organiza la biblioteca multimedia, que se quedaba sin ella, para que se reinicie él solo sin afectar a los demás, y retiré seis aplicaciones sin uso. Al preparar el reparto de direcciones de la casa no llegaban las peticiones: las cortaba el cortafuegos interno del propio servicio.</p></li>
