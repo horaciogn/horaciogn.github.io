@@ -167,7 +167,7 @@ footer .in{padding-block:22px 34px;color:var(--muted);font-size:.9rem;display:fl
       <h1>Mantengo en marcha un pequeño <em>centro de datos</em>. En casa, cada día.</h1>
       <p class="lead">Soy <b>Horacio</b>, estudiante de 2.º de SMR (Sistemas Microinformáticos y Redes). Desde noviembre de 2026 monto y cuido mis propios servidores: <b>copias de seguridad, protección frente a ataques, avisos automáticos y resolución de averías</b>. Es el trabajo diario del departamento de informática de una empresa, a escala pequeña, y aquí está documentado.</p>
       <div class="who">
-        <span class="pill" id="actualizado">Actualizado el 06/12/2026</span>
+        <span class="pill" id="actualizado">Actualizado el 17/12/2026</span>
       </div>
       <div class="cta">
         <a class="btn main" href="#aporto">Qué puedo aportar</a>
@@ -274,10 +274,10 @@ footer .in{padding-block:22px 34px;color:var(--muted);font-size:.9rem;display:fl
       <div><span class="k fix">Cómo lo arreglé</span><p>Cambié a un modo que baja en reposo y sube cuando hay trabajo (<span class="mono">schedutil</span>).</p></div>
     </article>
     <article class="case">
-      <h3>Dos programas que no se entendían</h3>
-      <div><span class="k">Qué pasaba</span><p>El programa de subtítulos no podía usar el reconocimiento de voz instalado en la tarjeta gráfica.</p></div>
-      <div><span class="k">Por qué</span><p>Cada uno esperaba el audio en un formato y una dirección distintos.</p></div>
-      <div><span class="k fix">Cómo lo arreglé</span><p>Escribí un pequeño traductor en Python que conecta los dos. Ahora se pueden crear subtítulos en el idioma del audio o en inglés sin instalar nada más.</p></div>
+      <h3>Una copia de seguridad que no fallaba, pero tampoco terminaba</h3>
+      <div><span class="k">Qué pasaba</span><p>La copia diaria a la nube llevaba días sin hacerse y no había saltado ningún error.</p></div>
+      <div><span class="k">Por qué</span><p>El motor de contenedores del servidor de aplicaciones se había estropeado. La copia le pedía datos a una de sus bases de datos y se quedaba esperando una respuesta que nunca llegaba.</p></div>
+      <div><span class="k fix">Cómo lo arreglé</span><p>Puse un tiempo máximo a cada paso de la copia, para que si algo no responde falle y avise en vez de quedarse colgada. Después rehíce el motor de contenedores, guardando el anterior, y volvieron los seis servicios y la copia.</p></div>
     </article>
   </div>
 </section>
@@ -358,6 +358,8 @@ footer .in{padding-block:22px 34px;color:var(--muted);font-size:.9rem;display:fl
     <h2 id="h-bit">Cómo ha ido creciendo</h2>
   </div>
   <ol id="bitacora" reversed>
+    <li><time datetime="2026-12-11">11 dic 2026</time><p>Limpieza del laboratorio: retiré los servicios que nadie usaba y ordené los scripts antiguos sin borrar nada que se pudiera necesitar. Creé una revisión automática, tres veces por semana, que comprueba que la biblioteca de series está completa y busca lo que falta.</p></li>
+    <li><time datetime="2026-12-09">9 dic 2026</time><p>Reparé el servidor de aplicaciones, que llevaba días con seis servicios parados (avisos al móvil, automatizaciones, entrenamiento, finanzas, documentos y buscador), y la copia a la nube, que se había quedado bloqueada esperando a esos servicios. Además, los avisos de los servidores separan ahora los fallos del resto para que lo urgente no se pierda.</p></li>
     <li><time datetime="2026-12-06">6 dic 2026</time><p>Un corte de luz sirvió de prueba real: los dos servidores se encendieron solos al volver la corriente. Además, las tareas automáticas que chocaban con el límite semanal de uso del asistente de IA ya no se reintentan en vano: leen cuándo se renueva y se reprograman para ese momento.</p></li>
     <li><time datetime="2026-11-28">28 nov 2026</time><p>Reforcé las actualizaciones automáticas tras una avería en el servidor de aplicaciones: ahora paran el motor de contenedores antes de guardar la copia previa y, si ese motor no responde, se saltan ese equipo para no empeorar el fallo.</p></li>
     <li><time datetime="2026-11-27">27 nov 2026</time><p>Revisión a fondo de todo el laboratorio: programas al día, sistema renovado en dos servicios, aplicaciones sin uso retiradas y cortafuegos activo en los dos servidores, que solo deja pasar lo permitido.</p></li>
