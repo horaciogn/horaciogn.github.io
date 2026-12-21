@@ -11,6 +11,7 @@
 <meta property="og:description" content="Portfolio de Horacio, técnico de sistemas y redes en formación (2.º SMR): servidores, copias de seguridad, ciberseguridad y automatización en un laboratorio propio.">
 <meta property="og:type" content="website">
 <title>Home Lab de Horacio</title>
+<meta name="claude:search" content="Portfolio de un estudiante de sistemas y redes que documenta su laboratorio de servidores en casa. Presenta lo que puede aportar a una empresa, averías resueltas con su diagnóstico, cómo están montados los dos servidores, las tareas automáticas y una bitácora por fechas. Diseño claro con acentos naranjas y un armario de servidores dibujado. También: CV web, home lab, portfolio técnico.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
 /* Layout: banda clara de cabecera con un rack dibujado en CSS; debajo, bandas claras de lectura (aportación, casos, montaje, automatización, bitácora) en una columna de 1100 px */
@@ -167,7 +168,7 @@ footer .in{padding-block:22px 34px;color:var(--muted);font-size:.9rem;display:fl
       <h1>Mantengo en marcha un pequeño <em>centro de datos</em>. En casa, cada día.</h1>
       <p class="lead">Soy <b>Horacio</b>, estudiante de 2.º de SMR (Sistemas Microinformáticos y Redes). Desde noviembre de 2026 monto y cuido mis propios servidores: <b>copias de seguridad, protección frente a ataques, avisos automáticos y resolución de averías</b>. Es el trabajo diario del departamento de informática de una empresa, a escala pequeña, y aquí está documentado.</p>
       <div class="who">
-        <span class="pill" id="actualizado">Actualizado el 17/12/2026</span>
+        <span class="pill" id="actualizado">Actualizado el 21/12/2026</span>
       </div>
       <div class="cta">
         <a class="btn main" href="#aporto">Qué puedo aportar</a>
@@ -189,7 +190,7 @@ footer .in{padding-block:22px 34px;color:var(--muted);font-size:.9rem;display:fl
 <div class="in">
   <div class="facts" aria-label="El laboratorio en cifras">
     <div class="fact"><b>2</b><span>servidores físicos que trabajan juntos</span></div>
-    <div class="fact"><b>40</b><span>servicios y equipos vigilados día y noche</span></div>
+    <div class="fact"><b>41</b><span>servicios y equipos vigilados día y noche</span></div>
     <div class="fact"><b>3</b><span>sitios con los datos importantes: el original, el otro servidor y la nube</span></div>
     <div class="fact"><b>4</b><span>equipos de prácticas de ciberseguridad, aislados</span></div>
   </div>
@@ -216,7 +217,7 @@ footer .in{padding-block:22px 34px;color:var(--muted);font-size:.9rem;display:fl
   </div>
   <div class="offer">
     <article class="card"><span class="n">Datos</span><h3>Que no se pierda nada</h3><p>Copias de seguridad automáticas de los dos servidores: las del principal se guardan en el otro y lo importante, además, cifrado en la nube. Una prueba mensual comprueba que de verdad se pueden recuperar.</p><span class="tools">Proxmox Backup Server · restic · ZFS</span></article>
-    <article class="card"><span class="n">Avisos</span><h3>Ver los problemas antes que los usuarios</h3><p>Vigilo 40 servicios y equipos, además del estado de los discos. Si algo falla o un disco empieza a estropearse, el sistema está preparado para avisarme.</p><span class="tools">Prometheus · Uptime Kuma · SMART</span></article>
+    <article class="card"><span class="n">Avisos</span><h3>Ver los problemas antes que los usuarios</h3><p>Vigilo 41 servicios y equipos, además del estado de los discos. Si algo falla o un disco empieza a estropearse, el sistema está preparado para avisarme.</p><span class="tools">Prometheus · Uptime Kuma · SMART</span></article>
     <article class="card"><span class="n">Seguridad</span><h3>Proteger los equipos</h3><p>Cortafuegos en los dos servidores, detección de intrusiones, bloqueo automático de ataques, contraseñas en un gestor propio y gestión desde fuera solo por una conexión privada cifrada (VPN).</p><span class="tools">Wazuh · CrowdSec · Fail2ban · cortafuegos de Proxmox · VPN</span></article>
     <article class="card"><span class="n">Servidores</span><h3>Montar y mantener servidores</h3><p>Muchos sistemas en dos máquinas físicas, con los servicios separados por grupos para limitar el alcance de un fallo.</p><span class="tools">Proxmox VE · contenedores LXC · máquinas virtuales · Docker</span></article>
     <article class="card"><span class="n">Redes</span><h3>Redes ordenadas y cifradas</h3><p>Reparto de direcciones y traducción de los nombres de las webs (DNS) propios para toda la casa, con un DNS de reserva; acceso cifrado (HTTPS) a las aplicaciones web principales y una red de pruebas separada con su propio cortafuegos.</p><span class="tools">DNS y DHCP · HTTPS · OPNsense · Samba y NFS · Windows Server y Active Directory</span></article>
@@ -268,16 +269,16 @@ footer .in{padding-block:22px 34px;color:var(--muted);font-size:.9rem;display:fl
       <div><span class="k fix">Cómo lo arreglé</span><p>Subí el límite del grupo a 6 GB y creé una revisión mensual automática que compara lo que usa cada servicio con lo que tiene. Cuando el consumo bajó a unos 1,5 GB, lo dejé de nuevo en 4 GB.</p></div>
     </article>
     <article class="case">
-      <h3>El procesador iba a menos de la mitad de su velocidad</h3>
-      <div><span class="k">Qué pasaba</span><p>Las tareas pesadas iban lentas: la CPU no pasaba de 1,6 GHz aunque llega a 3,9 GHz.</p></div>
-      <div><span class="k">Por qué</span><p>El modo de ahorro (<span class="mono">powersave</span>) la dejaba fija en la velocidad mínima.</p></div>
-      <div><span class="k fix">Cómo lo arreglé</span><p>Cambié a un modo que baja en reposo y sube cuando hay trabajo (<span class="mono">schedutil</span>).</p></div>
-    </article>
-    <article class="case">
       <h3>Una copia de seguridad que no fallaba, pero tampoco terminaba</h3>
       <div><span class="k">Qué pasaba</span><p>La copia diaria a la nube llevaba días sin hacerse y no había saltado ningún error.</p></div>
       <div><span class="k">Por qué</span><p>El motor de contenedores del servidor de aplicaciones se había estropeado. La copia le pedía datos a una de sus bases de datos y se quedaba esperando una respuesta que nunca llegaba.</p></div>
       <div><span class="k fix">Cómo lo arreglé</span><p>Puse un tiempo máximo a cada paso de la copia, para que si algo no responde falle y avise en vez de quedarse colgada. Después rehíce el motor de contenedores, guardando el anterior, y volvieron los seis servicios y la copia.</p></div>
+    </article>
+    <article class="case">
+      <h3>La alarma de la copia en la nube estaba en rojo, pero la copia no fallaba</h3>
+      <div><span class="k">Qué pasaba</span><p>La vigilancia marcaba como caída la copia de seguridad en la nube, aunque la copia terminaba bien cada noche.</p></div>
+      <div><span class="k">Por qué</span><p>El aviso miraba todo el espacio ocupado en la nube y saltaba al pasar de un límite fijo (12 GB) puesto al montar la copia. Ese espacio lo comparten otros archivos: la copia solo ocupa unos 4,5 GB.</p></div>
+      <div><span class="k fix">Cómo lo arreglé</span><p>Ahora mide el espacio libre real: se pone en rojo solo si la copia falla o queda menos de 1 GB, y avisa a diario cuando queda menos del 10 % libre, para hacer sitio antes de que se llene.</p></div>
     </article>
   </div>
 </section>
@@ -344,10 +345,13 @@ footer .in{padding-block:22px 34px;color:var(--muted);font-size:.9rem;display:fl
     <div class="auto"><span class="when">Cada hora</span><h3>Red con reserva</h3><p>El DNS de reserva se pone igual que el principal. Otro vigilante, más frecuente, comprueba que la casa recibe direcciones y, si falla el aviso normal, usa un segundo canal.</p></div>
     <div class="auto"><span class="when">Tras un corte de luz</span><h3>Encendido automático</h3><p>Los dos servidores están configurados para encenderse solos, arrancar sus servicios y avisar.</p></div>
     <div class="auto"><span class="when">Cada noche</span><h3>Copias de seguridad</h3><p>Los servicios se copian al servidor de copias y se guardan versiones diarias, semanales y mensuales.</p></div>
-    <div class="auto"><span class="when">Cada noche</span><h3>Copia fuera de casa</h3><p>Lo importante, cifrado y guardado en la nube.</p></div>
+    <div class="auto"><span class="when">Cada noche</span><h3>Copia fuera de casa</h3><p>Lo importante, cifrado y guardado en la nube. Vigila el espacio que queda y avisa antes de que se llene.</p></div>
+    <div class="auto"><span class="when">Cada noche</span><h3>Revisión y actualizaciones</h3><p>Repasa la salud de los dos servidores, instala las actualizaciones del sistema y comprueba que de verdad han quedado instaladas antes de apuntarlo.</p></div>
     <div class="auto"><span class="when">Cada semana</span><h3>Actualizaciones con vuelta atrás</h3><p>Antes de actualizar se guarda una instantánea, con el motor de contenedores parado para que quede limpia; si un equipo ya va mal, se lo salta. Si algo deja de funcionar, el sistema intenta volver atrás solo y queda registrado para revisarlo.</p></div>
+    <div class="auto"><span class="when">Cada semana</span><h3>Revisión de las tareas</h3><p>Lee los registros de las tareas del asistente de IA y detecta las que terminan «bien» sin haber hecho su trabajo.</p></div>
     <div class="auto"><span class="when">Cada mes</span><h3>Prueba de recuperación</h3><p>Recupera una copia real en un equipo de pruebas, comprueba que arranca y lo borra.</p></div>
     <div class="auto"><span class="when">Cada mes</span><h3>Informe de capacidad</h3><p>Espacio libre, ritmo de crecimiento, fecha estimada de llenado y estado de los discos.</p></div>
+    <div class="auto"><span class="when">En cada tarea</span><h3>Consumo de la IA controlado</h3><p>Cada tarea del asistente de IA usa el modelo más sencillo que le basta. Si el consumo de la semana pasa de un límite, solo siguen las tareas esenciales y llega un aviso.</p></div>
     <div class="auto"><span class="when">Cuando hace falta</span><h3>Voz a texto</h3><p>Un servicio propio, en la tarjeta gráfica, transcribe el audio de los vídeos para crear subtítulos.</p></div>
   </div>
 </section>
@@ -358,6 +362,9 @@ footer .in{padding-block:22px 34px;color:var(--muted);font-size:.9rem;display:fl
     <h2 id="h-bit">Cómo ha ido creciendo</h2>
   </div>
   <ol id="bitacora" reversed>
+    <li><time datetime="2026-12-20">20 dic 2026</time><p>La revisión semanal detectó que la revisión de cada noche daba por instaladas actualizaciones que no se habían aplicado. Ahora usa un método de actualización que también instala los componentes nuevos y comprueba la versión antes de apuntarla; esa misma noche dejó instalado y comprobado el núcleo nuevo del sistema (kernel).</p></li>
+    <li><time datetime="2026-12-17">17 dic 2026</time><p>Reduje el consumo de las tareas automáticas con IA, que llegaron a pararse por usar más de lo previsto: ahora cada una usa el modelo más sencillo que le basta y, si el consumo de la semana pasa de un límite, solo siguen las esenciales. También corregí la alarma de la copia en la nube, que saltaba sin que la copia fallara.</p></li>
+    <li><time datetime="2026-12-13">13 dic 2026</time><p>La revisión semanal automática detecta ahora las tareas con IA que terminan «bien» sin haber hecho su trabajo, leyendo sus registros. Lo motivó una tarea diaria que llevaba cuatro días sin hacer su trabajo y sin dar ningún error.</p></li>
     <li><time datetime="2026-12-11">11 dic 2026</time><p>Limpieza del laboratorio: retiré los servicios que nadie usaba y ordené los scripts antiguos sin borrar nada que se pudiera necesitar. Creé una revisión automática, tres veces por semana, que comprueba que la biblioteca de series está completa y busca lo que falta.</p></li>
     <li><time datetime="2026-12-09">9 dic 2026</time><p>Reparé el servidor de aplicaciones, que llevaba días con seis servicios parados (avisos al móvil, automatizaciones, entrenamiento, finanzas, documentos y buscador), y la copia a la nube, que se había quedado bloqueada esperando a esos servicios. Además, los avisos de los servidores separan ahora los fallos del resto para que lo urgente no se pierda.</p></li>
     <li><time datetime="2026-12-06">6 dic 2026</time><p>Un corte de luz sirvió de prueba real: los dos servidores se encendieron solos al volver la corriente. Además, las tareas automáticas que chocaban con el límite semanal de uso del asistente de IA ya no se reintentan en vano: leen cuándo se renueva y se reprograman para ese momento.</p></li>
